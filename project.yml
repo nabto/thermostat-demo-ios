@@ -14,7 +14,7 @@ packages:
     from: 4.1.0
   NabtoEdgeIamUtil:
     url: https://github.com/nabto/edge-iamutil-swift
-    from: 2.0.1
+    from: 2.1.0
   CBORCoding:
     url: https://github.com/SomeRandomiOSDev/CBORCoding.git
     from: 1.4.0
