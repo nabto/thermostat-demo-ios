@@ -4,7 +4,7 @@ Full example application showing how to control a Nabto Edge enabled thermostat 
 
 The app is written in SwiftUI and Swift 6 with all Nabto SDK access confined to a single actor, `NabtoClient`.
 
-Precompiled version is available for download from the App Store as described in the [guide on docs.nabto.com](https://docs.nabto.com/developer/guides/platforms/ios/thermostat.html).
+The app is no longer distributed through the App Store. Build it from source as described below and in the [guide on docs.nabto.com](https://docs.nabto.com/developer/guides/platforms/ios/thermostat.html).
 
 ## Building
 
